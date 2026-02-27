@@ -1,0 +1,19 @@
+# Bird Flight Prediction System - Environment Variables
+# Copy this file to .env and fill in your actual API keys
+
+# eBird API Key (Required for bird observation data)
+# Get your key from: https://documentation.ebird.org/
+EBIRD_API_KEY=your_ebird_api_key_here
+
+# Visual Crossing Weather API Key (Required for weather data)
+# Get your key from: https://weather.visualcrossing.com/
+WEATHER_API_KEY=your_weather_api_key_here
+
+# Optional: Custom windmill location (default: Rajasthan, India)
+# LAT=26.2389
+# LNG=73.0243
+# RADIUS=10
+
+# Optional: Model configuration
+# OPTUNA_TRIALS=50
+# DAYS_BACK=30
